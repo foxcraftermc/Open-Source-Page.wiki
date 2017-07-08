@@ -1,6 +1,6 @@
 # Plugins
 
-Wir verwenden einen Bungeecord-Server und mehrere (ca. 3-4) Spigot-Server (Serverversion: 1.8.8). Alle Server und Schilder werden mit einen [Cloudsystem](https://www.spigotmc.org/resources/cloudsystem.14071/) von _DevCubeHD_ gesteuert. Dies dient nur für unsere Teammitglieder, falls sie einen Konsolenzugang benötigen. Das Cloudsystem ist optional und wird zu einen Kauf **NICHT** empfohlen! Falls du ein gutes Schildersystem benötigst, wird [VinciSigns](https://www.spigotmc.org/resources/vincisigns.38459/) von _VinciDev_ empfohlen.
+Wir verwenden einen Bungeecord-Server und mehrere (ca. 3-4) Spigot-Server (Serverversion: 1.8.8). Alle Server und Schilder werden mit einen [Cloudsystem](https://www.spigotmc.org/resources/cloudsystem.14071/) von _DevCubeHD_ gesteuert. Dies dient nur für unsere Teammitglieder, falls sie einen Konsolenzugang benötigen. Das Cloudsystem ist optional und wird zu einen Kauf **nicht** empfohlen! Falls du ein gutes Schildersystem benötigst, wird [VinciSigns](https://www.spigotmc.org/resources/vincisigns.38459/) von _VinciDev_ empfohlen.
 
 **Bukkit/Spigot**
 * [Better Nick](https://www.spigotmc.org/resources/better-nick-api-1-8-3-1-12.39633/) von _DomeDD_
