@@ -50,9 +50,9 @@ Serverart: <i>vServer - KVM</i>
 <p>
 <b>Domain</b>
 <ul>
-Hoster: <a href="https://deinserverhost.de/">DeinServerhost</a>
+<a href="https://deinserverhost.de/">DeinServerhost</a> (Hoster)
 <br>
-DNS-Verwaltung: <a href="https://cloudflare.com/">Cloudflare</a>
+<a href="https://cloudflare.com/">Cloudflare</a> (DNS-Verwaltung)
 </ul>
 </p>
 
