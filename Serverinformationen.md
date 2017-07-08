@@ -48,9 +48,11 @@ Serverart: <i>vServer - KVM</i>
 <h3>Websiteinformation</h3>
 
 <p>
-<b>Informationen</b>
+<b>Domain</b>
 <ul>
-Um Templates zu bearbeiten, sind <b>keine</b> HTML5 oder PHP-Skills erforderlich. Man sollte bei Templates viel Zeit investieren und bei Fragen und Problemen sehr viel googeln.
+Hoster: <a href="https://deinserverhost.de/">DeinServerhost</a>
+<br>
+DNS-Verwaltung: <a href="https://cloudflare.com/">Cloudflare</a>
 </ul>
 </p>
 
@@ -58,5 +60,12 @@ Um Templates zu bearbeiten, sind <b>keine</b> HTML5 oder PHP-Skills erforderlich
 <b>Haupt-Website</b>
 <ul>
 Template: <a href="https://www.spigotmc.org/resources/flow-next-website-generation.40247/">Flow</a> von <i>alexander44233</i>
+</ul>
+</p>
+
+<p>
+<b>Informationen</b>
+<ul>
+Um Templates zu bearbeiten, sind <b>keine</b> HTML5 oder PHP-Skills erforderlich. Man sollte bei Templates viel Zeit investieren und bei Fragen und Problemen sehr viel googeln.
 </ul>
 </p>
