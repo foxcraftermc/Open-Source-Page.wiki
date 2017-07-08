@@ -1,4 +1,21 @@
-<h1>Programme</h1>
+<h1>Allgemeine Serverinformationen</h1>
+
+<p>
+<b>Server</b>
+<ul>
+Hoster: <a href="https://www.tube-hosting.de/"> <i>Tube-Hosting</i></a>
+<br>
+<b>Serverart:</b> vServer - KVM
+<br>
+<b>Arbeitsspeicher:</b> 16 GB RAM
+<br>
+<b>Prozessor-Kerne:</b> 6 Kerne
+<br>
+<b>Festplattengröße:</b> 75 GB SSD
+</ul>
+</p>
+
+<h2>Programme</h1>
 
 <p>
 <b>Linux</b> 
@@ -30,7 +47,7 @@
 
 ***
 
-<h2>Web-Templates</h2>
+<h3>Websiteinformation</h2>
 
 <p>
 <b>Informationen</b>
@@ -42,6 +59,6 @@ Um Templates zu bearbeiten, sind <b>keine</b> HTML5 oder PHP-Skills erforderlich
 <p>
 <b>Haupt-Website</b>
 <ul>
-<a href="https://www.spigotmc.org/resources/flow-next-website-generation.40247/">Flow</a> von <i>alexander44233</i>
+Template: <a href="https://www.spigotmc.org/resources/flow-next-website-generation.40247/">Flow</a> von <i>alexander44233</i>
 </ul>
 </p>
