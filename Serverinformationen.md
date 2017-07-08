@@ -15,7 +15,7 @@ Hoster: <a href="https://www.tube-hosting.de/"> <i>Tube-Hosting</i></a>
 </ul>
 </p>
 
-<h2>Programme</h1>
+<h2>Programme</h2>
 
 <p>
 <b>Linux</b> 
@@ -47,7 +47,7 @@ Hoster: <a href="https://www.tube-hosting.de/"> <i>Tube-Hosting</i></a>
 
 ***
 
-<h3>Websiteinformation</h2>
+<h3>Websiteinformation</h3>
 
 <p>
 <b>Informationen</b>
