@@ -50,16 +50,16 @@ Serverart: <i>vServer - KVM</i>
 <p>
 <b>Domain</b>
 <ul>
-<a href="https://deinserverhost.de/">DeinServerhost</a> (Hoster)
+<a href="https://deinserverhost.de/"><i>DeinServerhost</i></a> (Hoster)
 <br>
-<a href="https://cloudflare.com/">Cloudflare</a> (DNS-Verwaltung)
+<a href="https://cloudflare.com/"><i>Cloudflare</i></a> (DNS-Verwaltung)
 </ul>
 </p>
 
 <p>
 <b>Haupt-Website</b>
 <ul>
-Template: <a href="https://www.spigotmc.org/resources/flow-next-website-generation.40247/">Flow</a> von <i>alexander44233</i>
+<a href="https://www.spigotmc.org/resources/flow-next-website-generation.40247/">Flow</a> von <i>alexander44233</i> (Template)
 </ul>
 </p>
 
