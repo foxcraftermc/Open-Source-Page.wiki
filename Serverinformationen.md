@@ -17,6 +17,8 @@ Serverart: <i>vServer - KVM</i>
 </ul>
 </p>
 
+***
+
 <h2>Programme</h2>
 
 <p>
@@ -44,6 +46,8 @@ Serverart: <i>vServer - KVM</i>
 <a href="https://www.sinusbot.com/"> <i>SinusBot</i></a> (Musikbot)
 </ul>
 </p>
+
+***
 
 <h3>Websiteinformation</h3>
 
