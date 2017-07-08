@@ -45,8 +45,6 @@ Hoster: <a href="https://www.tube-hosting.de/"> <i>Tube-Hosting</i></a>
 </ul>
 </p>
 
-***
-
 <h3>Websiteinformation</h3>
 
 <p>
