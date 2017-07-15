@@ -10,6 +10,7 @@ Wir verwenden einen Bungeecord-Server und mehrere (ca. 3-4) Spigot-Server (Serve
 * [LobbySystem](https://www.spigotmc.org/resources/lobbysystem-mysql-bungeecord-en-de.38376/) von _Floxiii_
 * [Multiverse-Core](https://dev.bukkit.org/projects/multiverse-core/) von _fernferret und Co._
 * [PermissionsEx](https://dev.bukkit.org/projects/permissionsex/) von _Stornbow und zml2008_
+* [Pex Rangsystem](https://www.spigotmc.org/resources/pex-rangsystem.42644/) von _AgentHerbert_ 
 * [WorldEdit](https://dev.bukkit.org/projects/worldedit/) von _TomyLobo und Co._
 * [WorldGuard](https://dev.bukkit.org/projects/worldguard/) von _zml2008 und Co._
 
