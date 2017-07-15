@@ -63,7 +63,7 @@ Serverart: <i>vServer - KVM</i>
 <p>
 <b>Haupt-Website</b>
 <ul>
-<a href="https://www.spigotmc.org/resources/flow-next-website-generation.40247/">Flow</a> von <i>alexander44233</i> (Template)
+<a href="https://www.spigotmc.org/resources/fantasypvp-website-theme-no-plugin-s.43158/">FantasyPvP</a> von <i>BeeHopps</i> (Template)
 </ul>
 </p>
 
