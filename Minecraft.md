@@ -5,12 +5,12 @@ Wir verwenden einen Bungeecord-Server und mehrere (ca. 3-4) Spigot-Server (Serve
 **Bukkit/Spigot**
 * [Better Nick](https://www.spigotmc.org/resources/better-nick-api-1-8-3-1-12.39633/) von _DomeDD_
 * [CoinsAPI](https://www.spigotmc.org/resources/coinsapi.44001/) von _Floxiii_
-* [Essentials](https://www.spigotmc.org/resources/essentials-plugin-1-8-deutsch.42308/) von _x_Bomber_HD_
 * [Friends 3.0](https://www.spigotmc.org/resources/friends3-0-mc1-8-x-1-12-x.12063/) von _Flocrafter77_
 * [LobbySystem](https://www.spigotmc.org/resources/lobbysystem-mysql-bungeecord-en-de.38376/) von _Floxiii_
 * [Multiverse-Core](https://dev.bukkit.org/projects/multiverse-core/) von _fernferret und Co._
 * [PermissionsEx](https://dev.bukkit.org/projects/permissionsex/) von _Stornbow und zml2008_
-* [Pex Rangsystem](https://www.spigotmc.org/resources/pex-rangsystem.42644/) von _AgentHerbert_ 
+* [Pex Rangsystem](https://www.spigotmc.org/resources/pex-rangsystem.42644/) von _AgentHerbert_
+* [STAFFMODE](https://www.spigotmc.org/resources/%E2%96%B6-staffmode-%E2%97%80-1-8-1-12.40929/) von _BGHDNetwork_
 * [WorldEdit](https://dev.bukkit.org/projects/worldedit/) von _TomyLobo und Co._
 * [WorldGuard](https://dev.bukkit.org/projects/worldguard/) von _zml2008 und Co._
 
