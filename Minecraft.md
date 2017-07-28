@@ -25,7 +25,7 @@ Wir verwenden einen Bungeecord-Server und mehrere (ca. 3-4) Spigot-Server (Serve
 **Spielmodien**
 * **FoxBuild** (eigentl. Name: FreeBuild) wird in Kombination mit Essentials und WorldGuard benutzt.
 * **FoxCity** (eigentl. Name: [CityZen](https://www.spigotmc.org/resources/cityzen.19447/)) von _iamvishnu_
-* **FoxBlock** (eigentl. Name: [ASkyBlock](https://www.spigotmc.org/resources/askyblock.1220/) von _tastybento und Poslovitch_
+* **FoxBlock** (eigentl. Name: [ASkyBlock](https://www.spigotmc.org/resources/askyblock.1220/)) von _tastybento und Poslovitch_
 
 ***
 
