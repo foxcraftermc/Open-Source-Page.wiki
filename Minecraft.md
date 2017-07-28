@@ -1,12 +1,12 @@
 # Plugins
 
-Wir verwenden einen Bungeecord-Server und mehrere (ca. 3-4) Spigot-Server (Serverversion: 1.8.8). Alle Server und Schilder werden mit einen [Cloudsystem](https://www.spigotmc.org/resources/cloudsystem.14071/) von _DevCubeHD_ gesteuert. Dies dient nur für unsere Teammitglieder, falls sie einen Konsolenzugang benötigen. Das Cloudsystem ist optional und wird zu einen Kauf **nicht** empfohlen! Falls du ein gutes Schildersystem benötigst, wird [VinciSigns](https://www.spigotmc.org/resources/vincisigns.38459/) von _VinciDev_ empfohlen.
+Wir verwenden einen Bungeecord-Server und mehrere (ca. 3-4) Spigot-Server (Serverversion: 1.8.8). Alle Server und Schilder werden mit einen [Cloudsystem](https://www.spigotmc.org/resources/cloudsystem.14071/) von _DevCubeHD_ gesteuert. Dies dient nur für unsere Teammitglieder, falls sie einen Konsolenzugang benötigen. Das Cloudsystem ist optional und wird zu einen Kauf **nicht** empfohlen, da es nicht so gut für schwächere vServer optimiert sind! Falls du ein gutes Schildersystem benötigst, wird [VinciSigns](https://www.spigotmc.org/resources/vincisigns.38459/) von _VinciDev_ empfohlen. Für ein Cloudsystem wird das [CloudNet](https://www.spigotmc.org/resources/cloudnet.42059/) von _Dytanic_ empfohlen.
 
 **Bukkit/Spigot**
 * [Better Nick](https://www.spigotmc.org/resources/better-nick-api-1-8-3-1-12.39633/) von _DomeDD_
+* [CoinsAPI](https://www.spigotmc.org/resources/coinsapi.44001/) von _Floxiii_
 * [Essentials](https://www.spigotmc.org/resources/essentials-plugin-1-8-deutsch.42308/) von _x_Bomber_HD_
 * [Friends 3.0](https://www.spigotmc.org/resources/friends3-0-mc1-8-x-1-12-x.12063/) von _Flocrafter77_
-* [Little Server System](https://www.spigotmc.org/resources/little-server-system-sourcecode.32854/) von _FlockenKind_
 * [LobbySystem](https://www.spigotmc.org/resources/lobbysystem-mysql-bungeecord-en-de.38376/) von _Floxiii_
 * [Multiverse-Core](https://dev.bukkit.org/projects/multiverse-core/) von _fernferret und Co._
 * [PermissionsEx](https://dev.bukkit.org/projects/permissionsex/) von _Stornbow und zml2008_
@@ -25,6 +25,7 @@ Wir verwenden einen Bungeecord-Server und mehrere (ca. 3-4) Spigot-Server (Serve
 **Spielmodien**
 * **FoxBuild** (eigentl. Name: FreeBuild) wird in Kombination mit Essentials und WorldGuard benutzt.
 * **FoxCity** (eigentl. Name: [CityZen](https://www.spigotmc.org/resources/cityzen.19447/)) von _iamvishnu_
+* **FoxBlock** (eigentl. Name: [ASkyBlock](https://www.spigotmc.org/resources/askyblock.1220/) von _tastybento und Poslovitch_
 
 ***
 
